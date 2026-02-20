@@ -1,0 +1,43 @@
+name: Question
+description: Ask for help, clarification, or guidance
+labels: [question]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+      description: What would you like to know?
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: |
+        What were you trying to do? What have you already tried or read?
+        Include any error messages, code snippets, or links that help
+        explain the situation.
+
+  - type: checkboxes
+    id: components
+    attributes:
+      # Nanny Monitor components — adapt for other projects
+      label: Related components
+      description: Which parts of the project does your question relate to?
+      options:
+        - label: Audio capture (microphone input, audio engine)
+        - label: Cry analysis (sound classification, detection engine)
+        - label: Alerting (notifications, alert delivery)
+        - label: Watch sync (WatchConnectivity, phone-watch communication)
+        - label: Monitor interface (iPhone UI, session management)
+        - label: Watch interface (watchOS UI)
+        - label: Design system (theme, typography, spacing)
+        - label: Logging (log channels, file store, export)
+
+  - type: markdown
+    attributes:
+      value: |
+        ---
+        This project follows the
+        [Omnifi Foundation community governance model](https://handbook.omnifi.foundation/engineering/architecture/governance/).

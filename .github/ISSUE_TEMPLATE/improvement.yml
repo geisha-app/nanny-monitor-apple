@@ -1,0 +1,65 @@
+name: Improvement
+description: Enhance existing functionality
+labels: [improvement]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: What existing behaviour should be enhanced?
+    validations:
+      required: true
+
+  - type: textarea
+    id: current-behaviour
+    attributes:
+      label: Current behaviour
+      description: How does it work now? What is the limitation or friction?
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposed-behaviour
+    attributes:
+      label: Proposed behaviour
+      description: How should it work instead? Be as specific as possible.
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: components
+    attributes:
+      # Nanny Monitor components — adapt for other projects
+      label: Affected components
+      description: Which parts of the project does this improvement touch?
+      options:
+        - label: Audio capture (microphone input, audio engine)
+        - label: Cry analysis (sound classification, detection engine)
+        - label: Alerting (notifications, alert delivery)
+        - label: Watch sync (WatchConnectivity, phone-watch communication)
+        - label: Monitor interface (iPhone UI, session management)
+        - label: Watch interface (watchOS UI)
+        - label: Design system (theme, typography, spacing)
+        - label: Logging (log channels, file store, export)
+
+  - type: textarea
+    id: rationale
+    attributes:
+      label: Rationale
+      description: |
+        Why does this improvement matter? How does it benefit users or
+        contributors? Include any data, user feedback, or references that
+        support the case.
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Links, screenshots, related issues, or any other relevant information.
+
+  - type: markdown
+    attributes:
+      value: |
+        ---
+        This project follows the
+        [Omnifi Foundation community governance model](https://handbook.omnifi.foundation/engineering/architecture/governance/).

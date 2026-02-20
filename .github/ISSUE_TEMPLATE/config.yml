@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Community governance
+    url: https://handbook.omnifi.foundation/engineering/architecture/governance/
+    about: Learn about how decisions are made in this project

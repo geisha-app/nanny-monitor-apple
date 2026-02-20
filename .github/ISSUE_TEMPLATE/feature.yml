@@ -1,0 +1,63 @@
+name: Feature
+description: Propose new functionality
+labels: [feature]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: A clear description of the feature you are proposing.
+    validations:
+      required: true
+
+  - type: textarea
+    id: motivation
+    attributes:
+      label: Motivation
+      description: |
+        Why is this feature needed? What problem does it solve?
+        Include examples of what is currently difficult or impossible without it.
+
+  - type: checkboxes
+    id: components
+    attributes:
+      # Nanny Monitor components — adapt for other projects
+      label: Affected components
+      description: Which parts of the project does this feature involve?
+      options:
+        - label: Audio capture (microphone input, audio engine)
+        - label: Cry analysis (sound classification, detection engine)
+        - label: Alerting (notifications, alert delivery)
+        - label: Watch sync (WatchConnectivity, phone-watch communication)
+        - label: Monitor interface (iPhone UI, session management)
+        - label: Watch interface (watchOS UI)
+        - label: Design system (theme, typography, spacing)
+        - label: Logging (log channels, file store, export)
+
+  - type: textarea
+    id: proposed-approach
+    attributes:
+      label: Proposed approach
+      description: |
+        How could this feature work? A high-level description is sufficient.
+        If you have considered multiple approaches, describe your preferred one
+        here and list alternatives below.
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Other approaches you thought about and why they were not chosen.
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Screenshots, mockups, links to related issues, or any other relevant information.
+
+  - type: markdown
+    attributes:
+      value: |
+        ---
+        This project follows the
+        [Omnifi Foundation community governance model](https://handbook.omnifi.foundation/engineering/architecture/governance/).

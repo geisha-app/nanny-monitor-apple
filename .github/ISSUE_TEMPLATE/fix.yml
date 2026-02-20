@@ -1,0 +1,81 @@
+name: Fix
+description: Report a bug or defect
+labels: [fix]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: |
+        What went wrong? Describe the observed behaviour and what you expected
+        to happen instead.
+        If you think this was recently introduced, note the last version where
+        it worked correctly.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: A numbered list of steps to trigger the issue.
+      placeholder: |
+        1. Open the app
+        2. Start monitoring with AirPods connected
+        3. Wait 5 minutes
+        4. Observe that monitoring stops without notification
+    validations:
+      required: true
+
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity
+      description: How severe is the impact?
+      options:
+        - Critical (crash, data loss, or safety concern)
+        - Major (feature broken, no workaround)
+        - Minor (cosmetic or workaround available)
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: components
+    attributes:
+      # Nanny Monitor components — adapt for other projects
+      label: Affected components
+      description: Which parts of the project are involved?
+      options:
+        - label: Audio capture (microphone input, audio engine)
+        - label: Cry analysis (sound classification, detection engine)
+        - label: Alerting (notifications, alert delivery)
+        - label: Watch sync (WatchConnectivity, phone-watch communication)
+        - label: Monitor interface (iPhone UI, session management)
+        - label: Watch interface (watchOS UI)
+        - label: Design system (theme, typography, spacing)
+        - label: Logging (log channels, file store, export)
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Device model, OS version, and app version.
+      placeholder: |
+        Device: iPhone 17 Pro
+        OS: iOS 26.0
+        App version: 1.0.0 (build 42)
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Logs or screenshots
+      description: |
+        Attach any relevant logs (from the debug log export), screenshots,
+        or screen recordings that help illustrate the issue.
+
+  - type: markdown
+    attributes:
+      value: |
+        ---
+        This project follows the
+        [Omnifi Foundation community governance model](https://handbook.omnifi.foundation/engineering/architecture/governance/).
